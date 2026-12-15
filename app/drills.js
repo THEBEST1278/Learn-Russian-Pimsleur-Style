@@ -16,7 +16,7 @@ window.SENTENCES = [
   S('cafe', ['Два ко́фе, пожа́луйста.', 'Two coffees, please.'], ['Чай с молоко́м.', 'Tea with milk.'], ['Ко́фе с собо́й.', 'A coffee to take away.'], ['Вода́ с га́зом.', 'Sparkling water.']),
   S('food', ['Я люблю́ ры́бу.', 'I love fish.'], ['Я не ем ку́рицу.', "I don't eat chicken."], ['Э́тот суп о́чень вку́сный!', 'This soup is very tasty!'], ['Хлеб, пожа́луйста.', 'Bread, please.']),
   S('market', ['Есть друго́й разме́р?', 'Is there another size?'], ['Мо́жно посмотре́ть э́то?', 'May I look at this?'], ['Где здесь ры́нок?', 'Where is the market here?'], ['Я возьму́ два.', "I'll take two."]),
-  S('directions', ['Банк напра́во.', 'The bank is on the right.'], ['Иди́те нале́во, пото́м пря́мо.', 'Go left, then straight on.'], ['Э́то о́чень далёко.', "It's very far."], ['Метро́ ря́дом.', 'The metro is close by.']),
+  S('directions', ['Банк напра́во.', 'The bank is on the right.'], ['Иди́те нале́во, пото́м пря́мо.', 'Go left, then straight on.'], ['Э́то о́чень далеко́.', "It's very far."], ['Метро́ ря́дом.', 'The metro is close by.']),
   S('transport', ['Я е́ду на авто́бусе.', "I'm going by bus."], ['Два биле́та, пожа́луйста.', 'Two tickets, please.'], ['Где остано́вка?', 'Where is the stop?'], ['Мне ну́жно такси́.', 'I need a taxi.']),
   S('airport', ['Я из Росси́и.', "I'm from Russia."], ['На одну́ неде́лю.', 'For one week.'], ['Где вы́ход?', 'Where is the exit?'], ['Э́то мой бага́ж.', 'This is my luggage.']),
   S('hotel', ['У меня́ нет ключа́.', "I don't have a key."], ['За́втрак в во́семь.', 'Breakfast is at eight.'], ['Но́мер на две но́чи.', 'A room for two nights.'], ['Вай-фа́й не рабо́тает.', "The wifi doesn't work."]),

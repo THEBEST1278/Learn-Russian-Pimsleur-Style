@@ -660,3 +660,10 @@ p > span[lang="sw"] { white-space: nowrap; }
 .tw.stress.plain .m-hi { color: var(--text) !important; font-weight: 400; transform: none; }
 .tw.stress.plain .m-lo { color: var(--text) !important; }
 .tw-xl.stress { font-size: 2.6rem; }
+/* Russian words are long: in the small cards of the Stress page they shrink, and may break between syllables. */
+.tone-item { min-width: 0; overflow: hidden; }
+.tone-item .tw.stress { font-size: 1.3rem; white-space: normal; overflow-wrap: anywhere; }
+@media (min-width: 700px) { .tone-item .tw.stress { font-size: 1.7rem; } }
+.tone-chart .tone-item .tw.stress { font-size: 1.1rem; }
+@media (min-width: 700px) { .tone-chart .tone-item .tw.stress { font-size: 1.5rem; } }
+.tone-item .rom, .tone-item .en { overflow-wrap: anywhere; }

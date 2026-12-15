@@ -45,7 +45,7 @@ These are the phrases the author is least sure of:
 | `shoes-off` | Разува́ться?: natural as a guest's question, or Мне разу́ться? |
 | `ac-broken`, `wifi` | Кондиционе́р, вай-фа́й: stressed as people say them? |
 | `what-job` | Кем вы рабо́таете?: or Чем вы занима́етесь? |
-| `cold` / `caught-cold` | Я {простуди́лся\|простуди́лась}: natural for "I've caught a cold"? |
+| `caught-cold` | Я {простуди́лся\|простуди́лась}: natural for "I've caught a cold"? |
 | `same` | Одина́ковые: right for "the same" on its own? |
 | `depends` | Э́то зави́сит: Russians usually add от чего́. Better as Смотря́ как? |
 | `no-way` | Да ла́дно!: right for "no way!"? |

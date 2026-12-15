@@ -120,6 +120,9 @@ def stress(text):
         if plain(new).replace('ё', 'е').replace('Ё', 'Е') != w.replace('ё', 'е').replace('Ё', 'Е'):
             out.append(w)
             continue
+        if 'ё' in new.lower() and 'ё' not in w.lower():
+            out.append(w)  # the model chose a different word (далеко́ → далёко): leave it to be marked by hand
+            continue
         if 'ё' in new.lower() and syllables(new) > 1:
             new = new.replace(ACUTE, '')  # ё carries the stress itself
         out.append(new)
