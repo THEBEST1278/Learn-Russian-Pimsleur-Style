@@ -18,10 +18,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a545548e95` | До́брое у́тро! | Dóbroye útro! | good morning |  |
 | `e2a63bf609` | До́брый день! | Dóbryy den'! | good afternoon |  |
 | `a3ae4461a2` | До́брый ве́чер! | Dóbryy vécher! | good evening |  |
-| `c2a9dfa35a` | Меня́ зову́т А́нна. | Menyá zovút Ánna. | my name is {Ivan/Anna} |  |
-| `17af3c08d7` | зову́т А́нна. | zovút Ánna. | part of: my name is {Ivan/Anna} |  |
-| `02b01e2fd9` | меня́ | menyá | example in the note for: my name is {Ivan/Anna} |  |
-| `3bdde6208d` | зову́т | zovút | example in the note for: my name is {Ivan/Anna} |  |
+| `c2a9dfa35a` | Меня́ зову́т А́нна. | Menyá zovút Ánna. | my name is Anna |  |
+| `17af3c08d7` | зову́т А́нна. | zovút Ánna. | part of: my name is Anna |  |
+| `02b01e2fd9` | меня́ | menyá | example in the note for: my name is Anna |  |
+| `3bdde6208d` | зову́т | zovút | example in the note for: my name is Anna |  |
 | `beca1731c3` | Как вас зову́т? | Kak vas zovút? | what is your name? |  |
 | `e1da2a98ca` | О́чень прия́тно. | Óchen' priyátno. | nice to meet you |  |
 | `d8c8e57237` | Как дела́? | Kak delá? | how are you? |  |
@@ -35,7 +35,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `78164d71f4` | До свида́ния! | Do svidániya! | goodbye |  |
 | `7ba0283710` | Пока́! | Poká! | bye! (to a friend) |  |
 | `94011d52c2` | Споко́йной но́чи! | Spokóynoy nóchi! | good night |  |
-| `03a080bb90` | До́брое у́тро! Меня́ зову́т А́нна. | Dóbroye útro! Menyá zovút Ánna. | conversation: Good morning! My name is {Ivan/Anna}. |  |
+| `03a080bb90` | До́брое у́тро! Меня́ зову́т А́нна. | Dóbroye útro! Menyá zovút Ánna. | conversation: Good morning! My name is Anna. |  |
 | `5ed400677a` | О́чень прия́тно. Меня́ зову́т О́льга. Как дела́? | Óchen' priyátno. Menyá zovút Ól'ga. Kak delá? | conversation: Nice to meet you. I'm Olga. How are you? |  |
 | `e28367fe0f` | Хорошо́, спаси́бо. А у вас? | Khoroshó, spasíbo. A u vas? | conversation: Fine, thank you. And you? |  |
 | `163167434f` | То́же хорошо́. До свида́ния! | Tózhe khoroshó. Do svidániya! | conversation: Fine too. Goodbye! |  |
