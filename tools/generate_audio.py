@@ -158,14 +158,23 @@ async def generate(sem, voice, folder, text, failures, timing):
                 audio, bounds = bytearray(), []
                 # A few single words come back silent from one voice; a full stop after them fixes it.
                 say = text + '.' if attempt >= 2 else text
-                async for chunk in edge_tts.Communicate(SAY.get(say, say), voice, rate=RATE, boundary='WordBoundary', proxy=PROXY).stream():
+                async for chunk in edge_tts.Communicate(ru.tts(SAY.get(say, say)), voice, rate=RATE, boundary='WordBoundary', proxy=PROXY).stream():
                     if chunk['type'] == 'audio':
                         audio += chunk['data']
                     elif chunk['type'] == 'WordBoundary':
                         bounds.append(chunk)
                 if not have_audio:
                     out.write_bytes(bytes(audio))
-                slot[tag] = word_timing(text, bounds)
+                # Timings are found in the text the voice was given, then each word end is moved to
+                # the same word's end in the real text (the voice text has no marks).
+                said = ru.tts(SAY.get(text, text))
+                flat = word_timing(said, bounds)
+                back = dict(zip(sorted(ru.word_ends(said)), sorted(ru.word_ends(text))))
+                for i in range(2, len(flat), 4):
+                    if flat[i] > 0:  # a ؟ timed on its own ends after the last word: moved along with it
+                        e = max((x for x in back if x <= flat[i]), default=None)
+                        flat[i] = -1 if e is None else back[e] + flat[i] - e
+                slot[tag] = flat
                 print(f'{folder:6} {"timing " if have_audio else ""}{text}')
                 PROGRESS['n'] += 1
                 if PROGRESS['n'] % 200 == 0:  # save as it goes, so a stopped run loses little

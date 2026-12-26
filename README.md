@@ -30,7 +30,7 @@ stress as part of every word:
 
 - **Stress marks everywhere.** All Russian text in the course has an accent on the stressed vowel
   (за́мок), as in Russian textbooks for foreigners. ё is always stressed and needs none. The voices
-  read the marks too, so the recordings put the stress where the text shows it.
+  know the stress of the words themselves, and pairs like за́мок and замо́к are respelled for them.
 - **A transliteration that shows the stress:** *molokó*, *zdrávstvuyte*, *pozháluysta*. It follows the
   spelling, with ь written as ' (*mat'*), and a few common words written as said: что *shto*, его́
   *yevó*, сего́дня *sevódnya*.
@@ -85,8 +85,8 @@ keep in step.
 ### The voices
 
 The computer voices are Microsoft's Russian neural voices, Dmitry (called Ivan here) and Svetlana
-(Anna), made with [edge-tts](https://github.com/rany2/edge-tts) (`tools/generate_audio.py`). They read
-the stress marks, so they stress words where the course does. They are clear and natural, but they are
+(Anna), made with [edge-tts](https://github.com/rany2/edge-tts) (`tools/generate_audio.py`). They get
+the text without the stress marks, which made them break words; see `SAY` in `tools/ru.py`. They are clear and natural, but they are
 not people. Recordings by native speakers are better still, and the app is built for them: see below.
 
 ### Native speaker audio

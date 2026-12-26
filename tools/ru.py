@@ -22,6 +22,22 @@ def plain(s):
     return s.replace(ACUTE, '')
 
 
+# Words that are spelled the same and told apart only by their stress, respelled so that the voices put it right.
+# A doubled letter pulls the voice onto that syllable; the other word of each pair is what it says for the plain spelling.
+SAY = {
+    'замо́к': 'замоок', 'мука́': 'мукаа', 'муки́': 'мукии', 'сто́ит': 'стооит',
+    'плачу́': 'плачуу', 'атла́с': 'атлаас', 'белки́': 'белкии', 'ви́на': 'виина',
+    'вина́': 'винаа', 'кружки́': 'кружкии', 'орга́н': 'оргаан', 'полки́': 'полкии',
+    'руки́': 'рукии', 'хлопо́к': 'хлопоок',
+}
+
+
+def tts(text):
+    """What the voices are given: the text without its stress marks. The voices know the stress of almost every word,
+    and a mark makes them break the word at it: до́ма came out as dama, замо́к as zamoka."""
+    return plain(WORD_RE.sub(lambda m: SAY.get(m.group(0).lower(), m.group(0)), text))
+
+
 def word_ends(text):
     """Where each word ends in the text (character index after its last letter)."""
     return {m.end() for m in WORD_RE.finditer(text)}
