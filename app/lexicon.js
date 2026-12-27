@@ -715,3 +715,35 @@ return {
   "ё": L("(the letter Ё)", []),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "откры́то": { en: "open", match: ["open"] },
+  "закры́то": { en: "closed", match: ["closed"] },
+  "си́льный": { en: "strong, heavy (rain)", match: [] },
+  "кафе́": { en: "a café", match: ["café"] },
+  "встре́чи": { en: "a meeting (до встре́чи: see you soon)", match: [] },
+  "сходи́": { en: "go (and come back)!", match: ["go"] },
+  "нужны́": { en: "are needed (нам нужны́: we need)", match: [] },
+  "я́йца": { en: "eggs", match: ["eggs"] },
+  "помидо́ров": { en: "(of) tomatoes", match: ["tomatoes"] },
+  "покупа́й": { en: "buy!", match: ["buy"] },
+  "Каза́ни": { en: "(in) Kazan", match: ["kazan"] },
+  "еда́": { en: "food", match: ["food"] },
+  "вку́сная": { en: "tasty", match: [] },
+  "гости́нице": { en: "(in) the hotel", match: ["the hotel"] },
+  "скуча́ю": { en: "(I) miss", match: ["miss"] },
+  "по": { en: "for, about (скуча́ю по тебе́: I miss you)", match: [] },
+  "ты": { en: "you (to a friend)", match: ["you"] },
+  "тебя́": { en: "you (to a friend)", match: ["you"] },
+  "пей": { en: "drink!", match: ["drink"] },
+  "спи": { en: "sleep!", match: ["sleep"] },
+  "ходи́": { en: "go! (не ходи́: don't go)", match: ["go"] },
+  "рабо́ту": { en: "(to) work", match: ["work"] },
+  "выздора́вливай": { en: "get well!", match: ["get well"] },
+  "пошла́": { en: "(she) went, set off", match: ["went"] },
+  "сказа́ла": { en: "(she) said", match: ["said"] },
+  "волнова́лась": { en: "(she) was worried", match: ["was", "worried"] },
+  "мужчи́на": { en: "a man", match: ["a man"] },
+  "сказа́л": { en: "(he) said", match: ["said"] },
+});
